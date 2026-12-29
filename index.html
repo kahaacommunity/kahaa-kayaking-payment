@@ -16,63 +16,66 @@
       --sage: #6B7250;
       --cream: #F5EFE6;
       --beige: #E8DED0;
+      --white: #FFFCF7;
     }
 
     * {
-      box-sizing: border-box;
       margin: 0;
       padding: 0;
+      box-sizing: border-box;
     }
 
     body {
-      font-family: Arial, sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
       background: var(--cream);
       color: var(--olive);
       min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
+      padding: 28px 16px;
     }
 
     .container {
       width: 100%;
-      max-width: 460px;
-      background: #fffdf9;
-      border: 1px solid var(--beige);
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: 0 12px 40px rgba(63, 71, 40, 0.08);
+      max-width: 480px;
+      margin: 0 auto;
     }
 
-    .top {
+    .card {
+      background: var(--white);
+      border: 1px solid var(--beige);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 12px 35px rgba(63, 71, 40, 0.08);
+    }
+
+    .header {
       background: var(--olive);
       color: var(--cream);
-      padding: 30px 25px;
       text-align: center;
+      padding: 30px 20px;
     }
 
     .brand {
-      font-size: 28px;
+      font-size: 27px;
       font-weight: 800;
-      letter-spacing: 4px;
-      margin-bottom: 8px;
+      letter-spacing: 5px;
     }
 
-    .tagline {
-      font-size: 11px;
-      letter-spacing: 1px;
-      opacity: 0.85;
+    .brand-subtitle {
+      font-size: 10px;
+      letter-spacing: 3px;
+      margin-top: 7px;
+      opacity: 0.75;
     }
 
     .content {
-      padding: 28px 24px;
+      padding: 28px 22px;
+      text-align: center;
     }
 
     .eyebrow {
       color: var(--terracotta);
       font-size: 11px;
-      font-weight: bold;
+      font-weight: 700;
       letter-spacing: 2px;
       text-transform: uppercase;
       margin-bottom: 12px;
@@ -80,30 +83,31 @@
 
     h1 {
       font-family: Georgia, serif;
-      font-size: 34px;
-      line-height: 1.12;
+      font-size: 32px;
+      line-height: 1.15;
       margin-bottom: 12px;
+      color: var(--olive);
     }
 
-    .intro {
+    .description {
       color: var(--brown);
       font-size: 14px;
       line-height: 1.7;
-      margin-bottom: 24px;
     }
 
     .event-details {
+      margin-top: 25px;
+      padding: 20px;
       background: var(--cream);
-      border-radius: 12px;
-      padding: 17px;
-      margin-bottom: 24px;
+      border-radius: 14px;
+      text-align: left;
     }
 
     .detail {
       display: flex;
       justify-content: space-between;
       gap: 12px;
-      padding: 10px 0;
+      padding: 9px 0;
       border-bottom: 1px solid var(--beige);
       font-size: 13px;
     }
@@ -112,103 +116,184 @@
       border-bottom: none;
     }
 
-    .detail span:first-child {
+    .detail-label {
       color: var(--sage);
     }
 
-    .detail strong {
+    .detail-value {
+      font-weight: 700;
       text-align: right;
     }
 
-    .price-box {
-      text-align: center;
-      padding: 22px;
-      border: 1px solid var(--beige);
-      border-radius: 12px;
-      margin-bottom: 20px;
+    .price-section {
+      margin: 25px 0;
+      padding: 20px;
+      background: var(--olive);
+      color: var(--cream);
+      border-radius: 14px;
     }
 
     .price-label {
-      font-size: 12px;
-      color: var(--sage);
-      margin-bottom: 5px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      opacity: 0.8;
+      text-transform: uppercase;
     }
 
     .price {
-      font-size: 40px;
-      font-weight: 800;
-      color: var(--olive);
+      font-family: Georgia, serif;
+      font-size: 42px;
+      font-weight: 700;
+      margin: 7px 0;
     }
 
     .price-note {
       font-size: 12px;
-      color: var(--brown);
-      margin-top: 5px;
+      opacity: 0.8;
     }
 
-    .pay-button {
+    .payment-section {
+      margin-top: 28px;
+    }
+
+    h2 {
+      font-family: Georgia, serif;
+      font-size: 23px;
+      margin-bottom: 9px;
+    }
+
+    .payment-description {
+      color: var(--brown);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .qr-wrapper {
+      margin: 22px auto;
+      padding: 15px;
+      width: fit-content;
+      background: #fff;
+      border: 1px solid var(--beige);
+      border-radius: 16px;
+    }
+
+    .payment-qr {
       display: block;
-      width: 100%;
-      padding: 17px;
-      background: var(--terracotta);
-      color: white;
-      text-decoration: none;
-      text-align: center;
-      font-size: 15px;
-      font-weight: bold;
-      border-radius: 10px;
-      transition: 0.2s;
+      width: 230px;
+      max-width: 100%;
+      height: auto;
     }
 
-    .pay-button:active {
-      transform: scale(0.98);
+    .qr-caption {
+      font-size: 11px;
+      color: var(--sage);
+      margin-top: 10px;
     }
 
-    .payment-note {
-      font-size: 12px;
-      line-height: 1.7;
-      color: var(--brown);
-      text-align: center;
-      margin: 14px 0 22px;
+    .or-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 20px 0;
+      color: var(--sage);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .or-divider::before,
+    .or-divider::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: var(--beige);
     }
 
     .upi-box {
+      padding: 16px;
       background: var(--cream);
-      border-radius: 10px;
-      padding: 17px;
-      text-align: center;
+      border-radius: 12px;
     }
 
     .upi-label {
       font-size: 11px;
       color: var(--sage);
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
 
     .upi-id {
-      font-size: 14px;
-      font-weight: bold;
-      word-break: break-all;
+      font-size: 15px;
+      font-weight: 700;
+      word-break: break-word;
+      margin-bottom: 13px;
     }
 
     .copy-button {
-      margin-top: 12px;
-      border: 1px solid var(--olive);
-      background: transparent;
-      color: var(--olive);
-      padding: 10px 18px;
-      border-radius: 7px;
-      font-size: 12px;
-      font-weight: bold;
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 9px;
+      background: var(--terracotta);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
       cursor: pointer;
     }
 
-    .footer {
+    .copy-button:active {
+      transform: scale(0.98);
+    }
+
+    .payment-steps {
+      margin-top: 28px;
       padding: 20px;
-      text-align: center;
-      border-top: 1px solid var(--beige);
-      color: var(--sage);
+      background: var(--cream);
+      border-radius: 14px;
+      text-align: left;
+    }
+
+    .payment-steps h3 {
+      font-size: 15px;
+      margin-bottom: 15px;
+    }
+
+    .step {
+      display: flex;
+      gap: 12px;
+      margin: 13px 0;
+      color: var(--brown);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .step-number {
+      flex-shrink: 0;
+      width: 23px;
+      height: 23px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--olive);
+      color: white;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .notice {
+      margin-top: 20px;
+      padding: 14px;
+      border: 1px solid var(--beige);
+      border-radius: 10px;
+      color: var(--brown);
       font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .footer {
+      padding: 22px;
+      text-align: center;
+      color: var(--sage);
+      font-size: 11px;
       line-height: 1.8;
     }
 
@@ -218,15 +303,15 @@
 
     @media (max-width: 380px) {
       h1 {
-        font-size: 30px;
-      }
-
-      .content {
-        padding: 23px 18px;
+        font-size: 28px;
       }
 
       .detail {
         font-size: 12px;
+      }
+
+      .payment-qr {
+        width: 200px;
       }
     }
   </style>
@@ -236,99 +321,182 @@
 
   <main class="container">
 
-    <header class="top">
-      <div class="brand">KAHAA</div>
-    </header>
+    <div class="card">
 
-    <section class="content">
+      <header class="header">
+        <div class="brand">KAHAA</div>
+        <div class="brand-subtitle">COMMUNITY</div>
+      </header>
 
-      <div class="eyebrow">Sunday Community Series</div>
+      <section class="content">
 
-      <h1>Kayaking<br>Adventure</h1>
+        <p class="eyebrow">An experience by Kahaa</p>
 
-      <p class="intro">
-        An evening of kayaking, sunset views and conversations.
-        Come join the Kahaa community for an adventure on the water.
-      </p>
+        <h1>Kayaking<br>Adventure</h1>
 
-      <div class="event-details">
+        <p class="description">
+          An evening of kayaking, sunset views and conversations.
+          Come paddle, explore and make new connections.
+        </p>
 
-        <div class="detail">
-          <span>Date</span>
-          <strong>Sunday, 3 January 2027</strong>
+        <div class="event-details">
+
+          <div class="detail">
+            <span class="detail-label">Date</span>
+            <span class="detail-value">Sunday, 3 January 2027</span>
+          </div>
+
+          <div class="detail">
+            <span class="detail-label">Time</span>
+            <span class="detail-value">4:30 PM</span>
+          </div>
+
+          <div class="detail">
+            <span class="detail-label">Venue</span>
+            <span class="detail-value">PaddleUp Kayaking, Vazhakkad</span>
+          </div>
+
+          <div class="detail">
+            <span class="detail-label">Includes</span>
+            <span class="detail-value">Tea & Snacks</span>
+          </div>
+
         </div>
 
-        <div class="detail">
-          <span>Time</span>
-          <strong>4:30 PM</strong>
+        <div class="price-section">
+          <p class="price-label">Participation Fee</p>
+          <div class="price">₹299</div>
+          <p class="price-note">Per participant</p>
         </div>
 
-        <div class="detail">
-          <span>Venue</span>
-          <strong>PaddleUp Kayaking, Vazhakkad</strong>
+        <section class="payment-section">
+
+          <h2>Complete Your Payment</h2>
+
+          <p class="payment-description">
+            Scan the QR code using any UPI app.
+            The payment amount of ₹299 is pre-filled.
+          </p>
+
+          <div class="qr-wrapper">
+            <img
+              src="kahaa-fixed-299-upi-qr.png"
+              alt="Kahaa fixed ₹299 UPI payment QR code"
+              class="payment-qr"
+            >
+            <p class="qr-caption">
+              Scan to pay ₹299
+            </p>
+          </div>
+
+          <div class="or-divider">OR PAY USING UPI ID</div>
+
+          <div class="upi-box">
+
+            <p class="upi-label">Kahaa UPI ID</p>
+
+            <p class="upi-id" id="upiId">
+              larshanke4887@oksbi
+            </p>
+
+            <button
+              type="button"
+              class="copy-button"
+              onclick="copyUPI()"
+            >
+              Copy UPI ID
+            </button>
+
+          </div>
+
+        </section>
+
+        <div class="payment-steps">
+
+          <h3>After completing payment</h3>
+
+          <div class="step">
+            <span class="step-number">1</span>
+            <span>Return to the Kahaa registration form.</span>
+          </div>
+
+          <div class="step">
+            <span class="step-number">2</span>
+            <span>Enter your 12-digit UTR transaction reference number.</span>
+          </div>
+
+          <div class="step">
+            <span class="step-number">3</span>
+            <span>Submit the registration form.</span>
+          </div>
+
+          <div class="step">
+            <span class="step-number">4</span>
+            <span>Wait for your WhatsApp confirmation after payment verification.</span>
+          </div>
+
         </div>
 
-        <div class="detail">
-          <span>Includes</span>
-          <strong>Tea &amp; Snacks</strong>
+        <div class="notice">
+          Your registration is not confirmed immediately after submitting
+          the form. Confirmation will be shared through WhatsApp
+          after successful payment verification.
         </div>
 
-      </div>
+      </section>
 
-      <div class="price-box">
-        <div class="price-label">Registration Fee</div>
-        <div class="price">₹299</div>
-        <div class="price-note">Per participant</div>
-      </div>
+      <footer class="footer">
+        <strong>KAHAA COMMUNITY</strong>
+        <br>
+        Where strangers become stories worth telling.
+        <br><br>
+        Chaya und. Varthamanam paraayaam.
+      </footer>
 
-      <a
-  class="pay-button"
-  href="tez://upi/pay?pa=larshanke4887@oksbi&am=299.00&cu=INR">
-  Pay ₹299 with Google Pay
-</a>
-
-      <p class="payment-note">
-        Tap the button to open your UPI payment app.
-        Complete the payment and return to the registration form.
-      </p>
-
-      <div class="upi-box">
-
-        <div class="upi-label">PAY DIRECTLY USING UPI ID</div>
-
-        <div class="upi-id" id="upiId">
-          larshanke4887@oksbi
-        </div>
-
-        <button class="copy-button" onclick="copyUPI()">
-          Copy UPI ID
-        </button>
-
-      </div>
-
-    </section>
-
-    <footer class="footer">
-      Payment will be manually verified.<br>
-      Your registration is confirmed only after verification.<br><br>
-
-      <strong>See you on the water!</strong><br>
-      Team Kahaa
-    </footer>
+    </div>
 
   </main>
 
   <script>
     function copyUPI() {
       const upi = "larshanke4887@oksbi";
+      const button = document.querySelector(".copy-button");
 
       if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(upi)
-          .then(() => alert("UPI ID copied successfully!"))
-          .catch(() => prompt("Copy this UPI ID:", upi));
+          .then(() => {
+            button.textContent = "UPI ID Copied!";
+            setTimeout(() => {
+              button.textContent = "Copy UPI ID";
+            }, 2000);
+          })
+          .catch(() => fallbackCopy(upi, button));
       } else {
-        prompt("Copy this UPI ID:", upi);
+        fallbackCopy(upi, button);
       }
+    }
+
+    function fallbackCopy(text, button) {
+      const input = document.createElement("textarea");
+      input.value = text;
+      input.style.position = "fixed";
+      input.style.opacity = "0";
+
+      document.body.appendChild(input);
+      input.select();
+
+      try {
+        document.execCommand("copy");
+        button.textContent = "UPI ID Copied!";
+      } catch (error) {
+        button.textContent = "Copy failed. Please copy manually.";
+      }
+
+      document.body.removeChild(input);
+
+      setTimeout(() => {
+        button.textContent = "Copy UPI ID";
+      }, 2000);
     }
   </script>
 
